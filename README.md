@@ -2,7 +2,8 @@
 
 Analisis faktor pendorong kepuasan kerja dari data survei 2.766 karyawan menggunakan **Power BI**.
 
-![Employee Job Satisfaction Analytics Dashboard](dashboard.png)
+<img width="722" height="622" alt="image" src="https://github.com/user-attachments/assets/61bf73e4-fae2-4ac9-8801-e01491087518" />
+
 
 ## Ringkasan
 
